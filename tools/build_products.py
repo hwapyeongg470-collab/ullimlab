@@ -303,6 +303,17 @@ def page(key):
   <title>{p["seo_title"]}</title>
   <meta name="description" content="{p["seo_desc"]}">
   <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://hwapyeongg470-collab.github.io/ullimlab/products/{key}.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ULLIM LAB">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="{p["seo_title"]}">
+  <meta property="og:description" content="{p["seo_desc"]}">
+  <meta property="og:url" content="https://hwapyeongg470-collab.github.io/ullimlab/products/{key}.html">
+  <meta property="og:image" content="https://hwapyeongg470-collab.github.io/ullimlab/%EC%A0%9C%ED%92%88%EC%9D%B4%EB%AF%B8%EC%A7%80/og/{key}.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../로고/web/symbol.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

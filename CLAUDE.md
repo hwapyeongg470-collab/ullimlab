@@ -64,6 +64,11 @@
 - 고친 뒤 다시 캡처한다. 최대 3번 반복한다.
 - 캡처는 `screenshots/` 폴더에 저장한다.
 
+## 주소 (2026-12-16)
+- 사이트: https://hwapyeongg470-collab.github.io/ullimlab/ (GitHub Pages, `main` 브랜치). 올리면 몇 분 뒤 바뀐다.
+- 링크 미리보기 그림: `제품이미지/og/*.jpg` (1200×630). 장소 사진을 바꾸면 `node tools/og.js <프로젝트 폴더>`로 다시 만든다.
+- 주소가 바뀌면 `index.html`과 `tools/build_products.py`의 canonical·og 주소를 함께 바꾼다.
+
 ## 필수 표시
 - 푸터: "이 사이트는 웹사이트 제작 포트폴리오를 위한 가상 브랜드입니다."
 - 구매 버튼을 누르면 실제 결제 대신 "포트폴리오용 가상 브랜드입니다" 안내를 띄운다.
