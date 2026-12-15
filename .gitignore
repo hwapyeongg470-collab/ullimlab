@@ -1,0 +1,9 @@
+# 점검용 캡처와 작업 파일
+screenshots/
+시안/
+착용사진/
+research.json
+Vrew Video*.mp4
+.claude/
+__pycache__/
+node_modules/

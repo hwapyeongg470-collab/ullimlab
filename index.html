@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>울림랩 ULLIM LAB · 인테리어 블루투스 스피커</title>
+  <meta name="description" content="마포 쇼룸에서 들어 보고 고르는 블루투스 스피커. 무드등 스피커, 앰프 없이 쓰는 북쉘프 스피커, 카페 스피커 납품.">
+  <meta name="theme-color" content="#121214">
+  <link rel="icon" type="image/png" href="로고/web/symbol.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,500&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~%C2%B0%C2%B1%C2%B7%C3%97%E2%80%93%E2%80%94%E2%80%98%E2%80%99%E2%80%9C%E2%80%9D%E2%80%A6">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400..600&display=swap&text=%EA%B0%80%EA%B0%84%EA%B0%90%EA%B0%99%EA%B0%9C%EA%B0%9D%EA%B1%B0%EA%B1%B4%EA%B2%8C%EA%B2%A0%EA%B2%B0%EA%B2%BD%EA%B3%84%EA%B3%A0%EA%B3%A8%EA%B3%B3%EA%B3%B5%EA%B3%BC%EA%B4%80%EA%B4%91%EA%B5%AC%EA%B7%80%EA%B7%B8%EA%B7%BC%EA%B8%B0%EA%B9%8C%EA%BB%98%EA%BD%82%EA%BF%89%EB%81%84%EB%81%8C%EB%81%95%EB%81%9D%EB%82%98%EB%82%A0%EB%82%A8%EB%82%A9%EB%82%AC%EB%82%B4%EB%83%85%EB%83%88%EB%84%88%EB%84%98%EB%84%A3%EB%85%84%EB%85%B8%EB%86%92%EB%86%93%EB%88%84%EB%8A%94%EB%8A%98%EB%8B%88%EB%8B%A4%EB%8B%A8%EB%8B%AC%EB%8C%80%EB%8D%94%EB%8D%B0%EB%8F%84%EB%8F%85%EB%8F%8C%EB%8F%99%EB%90%98%EB%91%90%EB%91%94%EB%91%98%EB%91%A1%EB%92%80%EB%92%A4%EB%93%9C%EB%93%A0%EB%93%A3%EB%93%A4%EB%93%B1%EB%94%94%EB%94%B0%EB%95%8C%EB%96%BB%EB%9B%B0%EB%9D%BC%EB%9E%8C%EB%9E%90%EB%9E%98%EB%9E%9C%EB%9E%A9%EB%9E%AB%EB%9F%AC%EB%A0%87%EB%A0%A4%EB%A0%A5%EB%A0%B8%EB%A1%9C%EB%A1%9D%EB%A3%8C%EB%A3%A8%EB%A3%B8%EB%A3%B9%EB%A4%98%EB%A5%98%EB%A5%A8%EB%A5%B4%EB%A5%B8%EB%A5%BC%EB%A6%84%EB%A6%85%EB%A6%AC%EB%A6%B0%EB%A6%BC%EB%A6%BD%EB%A7%81%EB%A7%88%EB%A7%8C%EB%A7%8E%EB%A7%9E%EB%A7%A4%EB%A9%88%EB%A9%B4%EB%AA%85%EB%AA%87%EB%AA%A8%EB%AA%BB%EB%AC%B4%EB%AC%B8%EB%AC%BB%EB%AC%BC%EB%AF%B8%EB%B0%94%EB%B0%96%EB%B0%98%EB%B0%9B%EB%B0%9D%EB%B0%A4%EB%B0%A9%EB%B0%B0%EB%B2%84%EB%B2%88%EB%B2%BD%EB%B3%80%EB%B3%B4%EB%B3%B8%EB%B3%BC%EB%B4%85%EB%B6%80%EB%B6%81%EB%B6%84%EB%B8%8C%EB%B8%94%EC%82%AC%EC%83%80%EC%83%81%EC%83%89%EC%83%9D%EC%84%9C%EC%84%A0%EC%84%A4%EC%84%B1%EC%84%B8%EC%84%BC%EC%86%8C%EC%87%BC%EC%88%98%EC%89%98%EC%8A%A4%EC%8A%AC%EC%8A%B5%EC%8B%9C%EC%8B%A0%EC%8B%A4%EC%8C%8D%EC%8D%A8%EC%93%B0%EC%94%81%EC%94%A9%EC%95%84%EC%95%85%EC%95%88%EC%95%8A%EC%95%8C%EC%95%B0%EC%95%B1%EC%95%BC%EC%95%BD%EC%96%91%EC%96%B4%EC%97%85%EC%97%86%EC%97%88%EC%97%90%EC%97%94%EC%97%AC%EC%97%B0%EC%97%B4%EC%98%80%EC%98%81%EC%98%86%EC%98%88%EC%98%A4%EC%98%A8%EC%98%AC%EC%99%80%EC%9A%94%EC%9A%A9%EC%9A%B0%EC%9A%B4%EC%9A%B8%EC%9B%81%EC%9B%83%EC%9B%8C%EC%9B%90%EC%9B%B9%EC%9C%84%EC%9C%97%EC%9C%BC%EC%9D%80%EC%9D%84%EC%9D%8C%EC%9D%98%EC%9D%B4%EC%9D%B8%EC%9D%BC%EC%9E%85%EC%9E%87%EC%9E%88%EC%9E%90%EC%9E%91%EC%9E%A5%EC%9E%AC%EC%A0%80%EC%A0%84%EC%A0%88%EC%A0%91%EC%A0%95%EC%A0%9C%EC%A0%B8%EC%A1%B0%EC%A2%85%EC%A3%BC%EC%A4%84%EC%A4%91%EC%A6%88%EC%A7%80%EC%A7%81%EC%A7%84%EC%A7%88%EC%A7%91%EC%AA%BD%EC%B0%BE%EC%B1%84%EC%B1%85%EC%B2%A0%EC%B2%AB%EC%B2%AD%EC%B2%B4%EC%B5%9C%EC%B6%9C%EC%B6%A5%EC%B6%A9%EC%B6%B0%EC%B7%A8%EC%B9%98%EC%B9%9C%EC%B9%A8%EC%B9%B4%EC%BA%94%EC%BB%A4%EC%BC%80%EC%BC%9C%EC%BC%AD%EC%BD%98%ED%81%AC%ED%83%A0%ED%84%B0%ED%85%8C%ED%85%94%ED%86%B5%ED%87%B4%ED%88%AC%ED%8A%B8%ED%8B%89%ED%8B%B0%ED%8C%81%ED%8C%8E%ED%8C%90%ED%8C%A8%ED%8E%98%ED%8E%99%ED%8F%89%ED%8F%AC%ED%8F%B0%ED%8F%B4%ED%8F%BC%ED%91%9C%ED%92%88%ED%94%84%ED%94%BC%ED%95%84%ED%95%98%ED%95%9C%ED%95%A0%ED%95%A8%ED%95%A9%ED%95%B4%ED%96%89%ED%98%B8%ED%98%BC%ED%99%94%ED%99%95%ED%9A%8C%ED%9B%84%ED%9C%B4">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" fetchpriority="high" href="제품이미지/webp/ullim_one_charcoal_hero-1920.webp" imagesrcset="제품이미지/webp/ullim_one_charcoal_hero-1280.webp 1280w, 제품이미지/webp/ullim_one_charcoal_hero-1920.webp 1920w" imagesizes="(max-width: 768px) 240vw, 111vw">
+  <script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 540px)').matches)document.documentElement.classList.add('flow');</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3 10h13M11 5l5 5-5 5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 20 20"><path d="M2 6h16M2 14h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 20 20"><path d="M4 4l12 12M16 4L4 16"/></symbol>
+</svg>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="ULLIM LAB 홈"></a>
+    <nav class="nav" aria-label="제품">
+      <a href="products/one.html">ULLIM ONE</a>
+      <a href="products/halo.html">ULLIM HALO</a>
+      <a href="products/studio.html">ULLIM STUDIO</a>
+      <a href="products/buds.html">ULLIM BUDS</a>
+    </nav>
+    <a class="header__cta" href="#showroom">쇼룸 청음 예약하기</a>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu" data-menu-open>
+      <svg class="icon"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__top">
+    <a class="logo" href="index.html" aria-label="ULLIM LAB 홈"></a>
+    <button class="menu-btn" type="button" aria-label="메뉴 닫기" data-menu-close>
+      <svg class="icon"><use href="#i-close"/></svg>
+    </button>
+  </div>
+  <ul class="menu__list">
+    <li><a href="products/one.html">ULLIM ONE</a></li>
+    <li><a href="products/halo.html">ULLIM HALO</a></li>
+    <li><a href="products/studio.html">ULLIM STUDIO</a></li>
+    <li><a href="products/buds.html">ULLIM BUDS</a></li>
+  </ul>
+  <div class="menu__cta">
+    <button class="btn btn--primary" type="button" data-notice>쇼룸 청음 예약하기</button>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+
+  <!-- 1. Hero : 첫 화면에는 제품, 제목, 부제만 -->
+  <section class="hero" id="hero">
+    <script>/* 영상을 틀 화면에서는 사진이 먼저 번쩍이지 않게 가려 둔다 (js/main.js가 이어받는다) */
+    if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.getElementById('hero').classList.add('is-waiting');</script>
+    <div class="hero__stage">
+      <!-- 영상이 한 번 재생되고, 끝 장면과 같은 구도의 사진으로 바뀐다 -->
+      <video class="hero__video" data-hero-video="제품이미지/video/ullim_one_charcoal_hero.mp4" muted playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+      <img class="hero__img fade-img" src="제품이미지/webp/ullim_one_charcoal_hero-1920.webp" srcset="제품이미지/webp/ullim_one_charcoal_hero-1280.webp 1280w, 제품이미지/webp/ullim_one_charcoal_hero-1920.webp 1920w" sizes="(max-width: 768px) 240vw, 111vw" alt="ULLIM ONE Charcoal" width="1920" height="1080" fetchpriority="high">
+    </div>
+    <div class="wrap hero__text">
+      <h1 class="hero__title">볼륨 <span class="accent">12</span>로<br>6평을 채웁니다.</h1>
+      <p class="hero__sub">마포 6평 원룸에서 시작해, 시제품 412개 끝에 만든 스피커입니다.</p>
+    </div>
+  </section>
+
+  <!-- 2. 실적 -->
+  <section class="section section--text" aria-label="실적">
+    <div class="wrap">
+      <ul class="stats stats--lead">
+        <li class="stat reveal">
+          <p class="stat__num">412<span class="stat__unit">개</span></p>
+          <p class="stat__desc">첫 제품을 만들기까지 버린 시제품</p>
+        </li>
+        <li class="stat reveal">
+          <p class="stat__num">3,200<span class="stat__unit">명</span></p>
+          <p class="stat__desc">ULLIM ONE 출시 첫 달 주문</p>
+        </li>
+        <li class="stat reveal">
+          <p class="stat__num">140<span class="stat__unit">곳</span></p>
+          <p class="stat__desc">울림랩 스피커로 음악을 트는 <span class="nowrap">카페·호텔·쇼룸</span></p>
+        </li>
+        <li class="stat reveal">
+          <p class="stat__num">2021<span class="stat__unit">년</span></p>
+          <p class="stat__desc">엔지니어 3명이 마포에서 설립</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. 제품 -->
+  <section class="section" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 class="h2" id="products-title">울림랩이 만드는 제품 4개</h2>
+      </div>
+      <ul class="products">
+        <li class="product">
+          <a href="products/one.html">
+            <div class="product__media fade-box" data-unveil><img src="제품이미지/webp/ullim_one_charcoal-1600.webp" srcset="제품이미지/webp/ullim_one_charcoal-960.webp 960w, 제품이미지/webp/ullim_one_charcoal-1600.webp 1600w" sizes="(min-width: 769px) 50vw, 100vw" alt="ULLIM ONE Charcoal" width="1600" height="1200" loading="lazy" decoding="async"></div>
+            <div class="product__body">
+              <h3 class="product__name">ULLIM ONE<svg class="icon"><use href="#i-arrow"/></svg></h3>
+              <p class="product__desc">지름 9.2cm 안에서 42Hz까지 내는 블루투스 스피커입니다. 자취방, 원룸 스피커로 만들었습니다.</p>
+              <p class="product__price">219,000원 <span class="ex">(예시)</span></p>
+            </div>
+          </a>
+        </li>
+        <li class="product">
+          <a href="products/halo.html">
+            <div class="product__media fade-box" data-unveil><img src="제품이미지/webp/ullim_halo_charcoal-1600.webp" srcset="제품이미지/webp/ullim_halo_charcoal-960.webp 960w, 제품이미지/webp/ullim_halo_charcoal-1600.webp 1600w" sizes="(min-width: 769px) 50vw, 100vw" alt="ULLIM HALO Charcoal" width="1600" height="1200" loading="lazy" decoding="async"></div>
+            <div class="product__body">
+              <h3 class="product__name">ULLIM HALO<svg class="icon"><use href="#i-arrow"/></svg></h3>
+              <p class="product__desc">조명과 소리를 한 기기에 넣은 무드등 스피커입니다. 침대 옆 조명 자리에 놓습니다.</p>
+              <p class="product__price">249,000원 <span class="ex">(예시)</span></p>
+            </div>
+          </a>
+        </li>
+        <li class="product">
+          <a href="products/studio.html">
+            <div class="product__media fade-box" data-unveil><img src="제품이미지/webp/ullim_studio_walnut-1600.webp" srcset="제품이미지/webp/ullim_studio_walnut-960.webp 960w, 제품이미지/webp/ullim_studio_walnut-1600.webp 1600w" sizes="(min-width: 769px) 50vw, 100vw" alt="ULLIM STUDIO Walnut" width="1600" height="1200" loading="lazy" decoding="async"></div>
+            <div class="product__body">
+              <h3 class="product__name">ULLIM STUDIO<svg class="icon"><use href="#i-arrow"/></svg></h3>
+              <p class="product__desc">앰프 없이 쓰는 스피커입니다. 입문용 북쉘프 스피커를 찾는 분이 TV에 케이블 하나로 연결합니다.</p>
+              <p class="product__price">590,000원 · 한 쌍 <span class="ex">(예시)</span></p>
+            </div>
+          </a>
+        </li>
+        <li class="product">
+          <a href="products/buds.html">
+            <div class="product__media fade-box" data-unveil><img src="제품이미지/webp/ullim_buds_charcoal-1600.webp" srcset="제품이미지/webp/ullim_buds_charcoal-960.webp 960w, 제품이미지/webp/ullim_buds_charcoal-1600.webp 1600w" sizes="(min-width: 769px) 50vw, 100vw" alt="ULLIM BUDS Charcoal" width="1600" height="1200" loading="lazy" decoding="async"></div>
+            <div class="product__body">
+              <h3 class="product__name">ULLIM BUDS<svg class="icon"><use href="#i-arrow"/></svg></h3>
+              <p class="product__desc">스피커의 드라이버 구조를 귀 안에 넣은 노이즈캔슬링 이어폰입니다.</p>
+              <p class="product__price">189,000원 <span class="ex">(예시)</span></p>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <div class="b2b">
+        <h3 class="h3">기업 납품</h3>
+        <p class="sub">카페 스피커, 호텔 객실 스피커를 공간 도면에 맞춰 배치하고 설치합니다.</p>
+        <button class="btn btn--ghost" type="button" data-notice>납품 문의하기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inside : ULLIM ONE 분해 (문구는 copy_v2.md PART 2 ONE 5단) -->
+  <section class="section inside" id="inside" aria-labelledby="inside-title">
+    <div class="inside__desktop">
+      <div class="inside__sticky">
+        <img class="inside__fallback fade-img" src="제품이미지/webp/ullim_one_charcoal-1600.webp" srcset="제품이미지/webp/ullim_one_charcoal-960.webp 960w, 제품이미지/webp/ullim_one_charcoal-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+        <canvas class="inside__canvas" data-scene="inside" aria-hidden="true"></canvas>
+        <div class="wrap">
+          <h2 class="h2 inside__title" id="inside-title">지름 9.2cm 안에 50mm 드라이버 1개와 패시브 라디에이터 2개를 넣었습니다. <span class="ex">(예시)</span></h2>
+        </div>
+        <div class="tag" data-tag="ring"><span class="tag__dot"></span><span class="tag__line"></span><span class="tag__text"><span class="name">윗면 링</span></span></div>
+        <div class="tag" data-tag="driver"><span class="tag__dot"></span><span class="tag__line"></span><span class="tag__text"><span class="name">50mm 드라이버 1개 <span class="ex">(예시)</span></span></span></div>
+        <div class="tag" data-tag="radiator"><span class="tag__dot"></span><span class="tag__line"></span><span class="tag__text"><span class="name">패시브 라디에이터 2개 <span class="ex">(예시)</span></span></span></div>
+        <div class="tag" data-tag="body"><span class="tag__dot"></span><span class="tag__line"></span><span class="tag__text"><span class="name">지름 9.2cm</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 사례 -->
+  <section class="section" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 class="h2" id="cases-title">울림랩을 둔 공간</h2>
+      </div>
+      <!-- 1000px 이상: 왼쪽 사진이 멈춰 있고, 읽는 공간에 놓인 제품으로 바뀐다 -->
+      <div class="cases-story" data-cases>
+        <div class="cases__stage" aria-hidden="true">
+          <div class="cases__pic cases__pic--place is-on" style="--fx:85%"><img src="제품이미지/webp/place_halo_cafe-960.webp" srcset="제품이미지/webp/place_halo_cafe-960.webp 960w, 제품이미지/webp/place_halo_cafe-1600.webp 1600w" sizes="(min-width: 1000px) 60vw, 1px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+          <div class="cases__pic cases__pic--place" style="--fx:75%"><img src="제품이미지/webp/place_one_hotel-960.webp" srcset="제품이미지/webp/place_one_hotel-960.webp 960w, 제품이미지/webp/place_one_hotel-1600.webp 1600w" sizes="(min-width: 1000px) 60vw, 1px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+          <div class="cases__pic cases__pic--place" style="--fx:100%"><img src="제품이미지/webp/place_studio_shop-960.webp" srcset="제품이미지/webp/place_studio_shop-960.webp 960w, 제품이미지/webp/place_studio_shop-1600.webp 1600w" sizes="(min-width: 1000px) 60vw, 1px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+          <div class="cases__pic cases__pic--place" style="--fx:57%"><img src="제품이미지/webp/place_showroom-960.webp" srcset="제품이미지/webp/place_showroom-960.webp 960w, 제품이미지/webp/place_showroom-1600.webp 1600w" sizes="(min-width: 1000px) 60vw, 1px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+        </div>
+        <ul class="cases">
+          <li class="is-on">
+            <div class="cases__own cases__own--place" style="--fx:85%" aria-hidden="true"><img src="제품이미지/webp/place_halo_cafe-960.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+            <h3 class="h3">연남동 카페 <span class="ex">(예시)</span></h3>
+            <p>테이블마다 HALO를 한 대씩 놓고, 앱 하나로 조명과 음악을 함께 켭니다. 설치 8대 <span class="ex">(예시)</span></p>
+          </li>
+          <li>
+            <div class="cases__own cases__own--place" style="--fx:75%" aria-hidden="true"><img src="제품이미지/webp/place_one_hotel-960.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+            <h3 class="h3">을지로 부티크 호텔 <span class="ex">(예시)</span></h3>
+            <p>객실 24개 <span class="ex">(예시)</span>에 ULLIM ONE을 두고, 체크아웃 때 앱에서 한 번에 끕니다.</p>
+          </li>
+          <li>
+            <div class="cases__own cases__own--place" style="--fx:100%" aria-hidden="true"><img src="제품이미지/webp/place_studio_shop-960.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+            <h3 class="h3">성수 브랜드 쇼룸 <span class="ex">(예시)</span></h3>
+            <p>매장 양쪽 벽에 STUDIO를 설치해 매장 음악을 틉니다. 설치 4대 <span class="ex">(예시)</span></p>
+          </li>
+          <li>
+            <div class="cases__own cases__own--place" style="--fx:57%" aria-hidden="true"><img src="제품이미지/webp/place_showroom-960.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+            <h3 class="h3">마포 울림랩 쇼룸</h3>
+            <p>4개 제품을 직접 들어 보는 공간입니다. 청음은 1회 30분, 예약제로 운영합니다.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 과정 -->
+  <section class="section section--text" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 class="h2" id="process-title">문의부터 설치까지 4단계</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__no">1</span>
+          <div><h3 class="h3">문의</h3><p>폼이나 전화로 공간 종류와 크기를 알려 주세요.</p></div>
+        </li>
+        <li class="step">
+          <span class="step__no">2</span>
+          <div><h3 class="h3">청음</h3><p>마포 쇼룸에서 30분 동안 제품을 직접 들어 봅니다.</p></div>
+        </li>
+        <li class="step">
+          <span class="step__no">3</span>
+          <div><h3 class="h3">배치안</h3><p>도면을 받은 뒤 3영업일 안에 몇 대를 어디에 둘지 보내 드립니다.</p></div>
+        </li>
+        <li class="step">
+          <span class="step__no">4</span>
+          <div><h3 class="h3">설치·관리</h3><p>서울·경기는 방문 설치합니다. 설치 후 앱 하나로 여러 대를 조절합니다.</p></div>
+        </li>
+      </ol>
+      <p class="steps-note small">개인 구매 고객: 문의와 청음 뒤 바로 구매합니다. 받은 날부터 30일 안에 반품할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- 6. 후기 -->
+  <section class="section section--text" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 class="h2" id="reviews-title">울림랩을 쓰는 사람들</h2>
+        <p class="reviews-note small">아래 후기는 포트폴리오용 예시 후기입니다.</p>
+      </div>
+      <div class="reviews reviews--lead">
+        <figure class="review reveal">
+          <blockquote>“오피스텔이라 늘 볼륨 10 아래로 들었어요. ONE은 같은 볼륨에서 방이 채워져요.”</blockquote>
+          <figcaption class="small">ONE 구매 · 직장인 (예시 후기)</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“앰프를 따로 사야 하는 줄 알고 3년을 미뤘어요. TV에 케이블 하나 꽂고 끝났습니다.”</blockquote>
+          <figcaption class="small">STUDIO 구매 · 30대 (예시 후기)</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“매장에 HALO를 놓고 조명과 음악을 한 앱에서 끄고 켭니다.”</blockquote>
+          <figcaption class="small">카페 대표 · 기업 납품 (예시 후기)</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="section section--text" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-layout">
+      <div class="section-head reveal">
+        <h2 class="h2" id="faq-title">문의 전에 많이 묻는 질문</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary><span class="h3">사기 전에 들어 볼 수 있나요?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p class="faq__a">마포 쇼룸에서 청음 예약을 받습니다. 1회 30분입니다. 스피커 청음 매장을 찾는 분은 예약 후 방문하세요.</p>
+        </details>
+        <details>
+          <summary><span class="h3">들어 보지 않고 샀다가 마음에 안 들면요?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p class="faq__a">받은 날부터 30일 안에 반품할 수 있습니다.</p>
+        </details>
+        <details>
+          <summary><span class="h3">원룸에서 써도 이웃에게 소리가 넘어가지 않나요?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p class="faq__a">ONE은 볼륨 12에서 6평을 채우도록 만들었습니다. 볼륨 12에서 옆방으로 넘어가는 소리는 30dB <span class="ex">(예시)</span>입니다.</p>
+        </details>
+        <details>
+          <summary><span class="h3">북쉘프 스피커인데 앰프를 따로 사야 하나요?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p class="faq__a">STUDIO는 앰프가 스피커 안에 들어 있습니다. 따로 사지 않습니다.</p>
+        </details>
+        <details>
+          <summary><span class="h3">카페에 몇 대가 필요한지 모르겠어요.</span><span class="pm" aria-hidden="true"></span></summary>
+          <p class="faq__a">도면이나 사진을 보내 주시면 3영업일 안에 배치안을 보내 드립니다. 배치안은 무료입니다 <span class="ex">(예시)</span>.</p>
+        </details>
+        <details>
+          <summary><span class="h3">고장 나면 어떻게 하나요?</span><span class="pm" aria-hidden="true"></span></summary>
+          <!-- 기업 고객 A/S 기간은 결정 전까지 표시하지 않음 (design.md 10) -->
+          <p class="faq__a">개인 고객은 구매 후 1년 동안 무상 A/S를 받습니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CTA : 문의 버튼은 여기에만 -->
+  <section class="section section--text cta" id="showroom" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 class="cta__title reveal" id="cta-title">들어 보고 결정하세요.</h2>
+      <div class="cta__btns">
+        <button class="btn btn--primary" type="button" data-notice>쇼룸 청음 예약하기</button>
+        <button class="btn btn--ghost" type="button" data-notice>납품 문의하기</button>
+      </div>
+      <p class="cta__note small">청음 무료 <span class="ex">(예시)</span> · 30일 반품 · 1년 무상 A/S</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span class="logo" role="img" aria-label="ULLIM LAB"></span>
+    <nav class="footer__nav" aria-label="바닥글">
+      <ul>
+        <li><a href="products/one.html">ULLIM ONE</a></li>
+        <li><a href="products/halo.html">ULLIM HALO</a></li>
+        <li><a href="products/studio.html">ULLIM STUDIO</a></li>
+        <li><a href="products/buds.html">ULLIM BUDS</a></li>
+      </ul>
+      <ul>
+        <li><a href="#cases">울림랩을 둔 공간</a></li>
+        <li><a href="#process">문의부터 설치까지 4단계</a></li>
+        <li><a href="#faq">문의 전에 많이 묻는 질문</a></li>
+        <li><a href="#showroom">쇼룸 청음 예약하기</a></li>
+      </ul>
+    </nav>
+    <p class="small">울림랩 ULLIM LAB · 서울 마포구 · 이 사이트는 웹사이트 제작 포트폴리오를 위한 가상 브랜드입니다.</p>
+  </div>
+</footer>
+
+<dialog class="notice" id="notice" closedby="any" aria-labelledby="notice-text">
+  <button class="notice__close" type="button" aria-label="닫기" data-notice-close>
+    <svg class="icon"><use href="#i-close"/></svg>
+  </button>
+  <p id="notice-text">포트폴리오용 가상 브랜드입니다.</p>
+</dialog>
+
+<script src="js/main.js"></script>
+<script src="js/models.js"></script>
+<script src="js/scenes.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh" crossorigin="anonymous"></script>
+<script defer src="js/flow.js"></script>
+</body>
+</html>
