@@ -27,6 +27,9 @@ def run():
             texts[path] = f.read()
         body = re.sub(r"<(script|style)[\s\S]*?</\1>|<!--[\s\S]*?-->", " ", texts[path])
         chars |= {c for c in html.unescape(re.sub(r"<[^>]+>", " ", body)) if "가" <= c <= "힣"}
+    # 예약·문의 창의 제목은 js/booking.js에 있다
+    with open(os.path.join(ROOT, "js", "booking.js"), encoding="utf-8") as f:
+        chars |= {c for c in "".join(re.findall(r"'[^'\n]*'", f.read())) if "가" <= c <= "힣"}
     hangul = "".join(sorted(chars))
 
     def link(family, text):

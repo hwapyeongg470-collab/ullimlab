@@ -343,7 +343,7 @@ def page(key):
     <nav class="nav" aria-label="제품">
 {nav}
     </nav>
-    <a class="header__cta" href="../index.html#showroom">{COMMON["book"]}</a>
+    <button class="header__cta" type="button" data-notice="book">{COMMON["book"]}</button>
     <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu" data-menu-open>
       <svg class="icon"><use href="#i-menu"/></svg>
     </button>
@@ -361,7 +361,7 @@ def page(key):
 {menu}
   </ul>
   <div class="menu__cta">
-    <button class="btn btn--primary" type="button" data-notice>{COMMON["book"]}</button>
+    <button class="btn btn--primary" type="button" data-notice="book">{COMMON["book"]}</button>
   </div>
 </div>
 
@@ -498,7 +498,7 @@ def page(key):
           {swatches(key, p, "buy")}
           <div class="buy__btns">
             <button class="btn btn--primary" type="button" data-notice="buy">{COMMON["buy"]}</button>
-            <button class="btn btn--ghost" type="button" data-notice>{COMMON["book"]}</button>
+            <button class="btn btn--ghost" type="button" data-notice="book">{COMMON["book"]}</button>
           </div>
           <p class="buy__note small">{COMMON["note"]}</p>
         </div>
@@ -539,10 +539,11 @@ def page(key):
         <li><a href="../index.html#cases">울림랩을 둔 공간</a></li>
         <li><a href="../index.html#process">문의부터 설치까지 4단계</a></li>
         <li><a href="../index.html#faq">문의 전에 많이 묻는 질문</a></li>
-        <li><a href="../index.html#showroom">쇼룸 청음 예약하기</a></li>
+        <li><button type="button" data-notice="book">{COMMON["book"]}</button></li>
       </ul>
     </nav>
     <p class="small">울림랩 ULLIM LAB · 서울 마포구 · 이 사이트는 웹사이트 제작 포트폴리오를 위한 가상 브랜드입니다.</p>
+    <p class="small footer__by">기획·제작: <a href="https://www.instagram.com/danmyeon.studio/" target="_blank" rel="noopener">단면 스튜디오<span class="sr-only"> (새 창)</span></a></p>
   </div>
 </footer>
 
@@ -554,6 +555,7 @@ def page(key):
   <p class="sub small" id="notice-sub" hidden>실제 결제는 진행되지 않습니다.</p>
 </dialog>
 
+<script src="../js/booking.js"></script>
 <script src="../js/main.js"></script>
 <script src="../js/models.js"></script>
 <script src="../js/viewer.js"></script>

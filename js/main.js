@@ -40,14 +40,16 @@
     if (e.key === 'Escape' && menu && menu.classList.contains('is-open')) setMenu(false);
   });
 
-  // 구매·예약·문의 버튼: 실제 결제·접수 대신 안내창
+  // 구매 버튼은 안내창, 예약·문의 버튼은 입력 창(js/booking.js)을 연다
   var notice = document.getElementById('notice');
   var noticeSub = document.getElementById('notice-sub');
   document.querySelectorAll('[data-notice]').forEach(function (b) {
     b.addEventListener('click', function () {
       if (menu && menu.classList.contains('is-open')) setMenu(false);
+      var kind = b.getAttribute('data-notice');
+      if (kind !== 'buy' && window.ullimBooking) { window.ullimBooking(kind); return; }
       // 구매 버튼만 "실제 결제는 진행되지 않습니다." 줄을 함께 보여 줌
-      if (noticeSub) noticeSub.hidden = b.getAttribute('data-notice') !== 'buy';
+      if (noticeSub) noticeSub.hidden = kind !== 'buy';
       if (notice && typeof notice.showModal === 'function') notice.showModal();
       else window.alert('포트폴리오용 가상 브랜드입니다.');
     });
