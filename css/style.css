@@ -22,18 +22,19 @@
   --fs-label: 0.8125rem;
 
   --pad-x: 20px;
-  --section-y: 96px;
+  --section-y: 120px;
   --max: 1280px;
   --header-h: 56px;
   --ease: cubic-bezier(0.2, 0, 0, 1);
   --ease-move: cubic-bezier(0.65, 0, 0.2, 1);
 }
 
+@media (min-width: 600px) { :root { --section-y: 144px; } }
 @media (min-width: 769px) {
-  :root { --pad-x: 40px; --section-y: 128px; --header-h: 64px; }
+  :root { --pad-x: 40px; --section-y: 168px; --header-h: 64px; }
 }
 @media (min-width: 1200px) {
-  :root { --pad-x: 80px; --section-y: 160px; }
+  :root { --pad-x: 80px; --section-y: 224px; }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -70,9 +71,10 @@ main:focus { outline: none; } /* 건너뛰기로 옮겨 온 초점 자리. 조�
 
 .section { padding: var(--section-y) 0; border-top: 1px solid var(--line); }
 /* 글자만 있는 홈 섹션: 사진이 있는 칸보다 위아래를 좁게 */
-.section--text { --section-y: 72px; }
-@media (min-width: 769px) { .section--text { --section-y: 96px; } }
-@media (min-width: 1200px) { .section--text { --section-y: 112px; } }
+.section--text { --section-y: 104px; }
+@media (min-width: 600px) { .section--text { --section-y: 128px; } }
+@media (min-width: 769px) { .section--text { --section-y: 144px; } }
+@media (min-width: 1200px) { .section--text { --section-y: 184px; } }
 
 .h2 { font-family: var(--font-display); font-size: var(--fs-h2); font-weight: 600; line-height: 1.22; letter-spacing: -0.015em; text-wrap: balance; }
 /* 섹션 번호 + 영문 이름: 점 + 선 브랜드 표시에 붙인다 (대문자·넓은 자간 쓰지 않음) */
@@ -91,8 +93,8 @@ main:focus { outline: none; } /* 건너뛰기로 옮겨 온 초점 자리. 조�
   white-space: nowrap;
 }
 
-.section-head { margin-bottom: 56px; }
-@media (min-width: 769px) { .section-head { margin-bottom: 80px; } }
+.section-head { margin-bottom: 64px; }
+@media (min-width: 769px) { .section-head { margin-bottom: 96px; } }
 
 /* ---------- 버튼 ---------- */
 .btn {
@@ -201,20 +203,20 @@ main:focus { outline: none; } /* 건너뛰기로 옮겨 온 초점 자리. 조�
 /* ---------- Hero ---------- */
 .hero { position: relative; display: flex; flex-direction: column; height: 100svh; min-height: 560px; overflow: hidden; }
 .hero__stage { position: absolute; inset: 0; min-height: 0; margin: 0; background: var(--bg); -webkit-mask-image: none; mask-image: none; }
-/* 영상과 사진은 같은 16:9 상자에 겹친다. 스피커(상자 가운데)가 화면 68% 지점에 온다 (design.md 18절)
+/* 영상과 사진은 같은 16:9 상자에 겹친다. 스피커(상자 가운데)가 화면 73% 지점에 온다 (design.md 18절)
    - 마스크: 스피커 둘레만 남겨, 영상 속 빛줄기가 배경·제목 뒤에 찍히지 않게 한다
    - lighten: 영상 앞부분 배경이 #121214보다 어두워 생기는 검은 테두리를 없앤다 */
 .hero__video, .hero__img {
   --mw: min(177.78svh, 111vw);
   display: block; position: absolute; inset: auto;
-  top: 50%; left: calc(68% - var(--mw) / 2); width: var(--mw); height: auto; max-width: none; aspect-ratio: 16 / 9;
+  top: 50%; left: calc(73% - var(--mw) / 2); width: var(--mw); height: auto; max-width: none; aspect-ratio: 16 / 9;
   object-fit: cover; transform: translateY(-50%); mix-blend-mode: lighten;
   -webkit-mask-image: linear-gradient(to right, transparent 29%, #000 39%, #000 63%, transparent 76%), linear-gradient(to bottom, transparent 2%, #000 17%, #000 83%, transparent 98%), radial-gradient(ellipse 27% 60% at 51% 50%, #000 68%, transparent 100%);
           mask-image: linear-gradient(to right, transparent 29%, #000 39%, #000 63%, transparent 76%), linear-gradient(to bottom, transparent 2%, #000 17%, #000 83%, transparent 98%), radial-gradient(ellipse 27% 60% at 51% 50%, #000 68%, transparent 100%);
   -webkit-mask-composite: source-in; mask-composite: intersect;
 }
 /* 세로로 긴 화면(태블릿): 제목이 아래에 따로 있으므로 가운데에 크게 */
-@media (max-aspect-ratio: 1/1) { .hero__video, .hero__img { --mw: min(160vw, 100svh); top: 42%; left: calc(50% - var(--mw) / 2); } }
+@media (max-aspect-ratio: 1/1) { .hero__video, .hero__img { --mw: min(160vw, 92svh); top: 38%; left: calc(50% - var(--mw) / 2); } }
 .hero__video { opacity: 0; transition: opacity 300ms var(--ease); }
 .hero.is-playing .hero__video { opacity: 1; }
 .hero__img { transition: opacity 700ms var(--ease); }
@@ -222,22 +224,29 @@ main:focus { outline: none; } /* 건너뛰기로 옮겨 온 초점 자리. 조�
 .hero.is-waiting .hero__img, .hero.is-playing:not(.is-done) .hero__img { opacity: 0; }
 .hero__stage, .hero__text { z-index: 1; }
 .hero__text { position: relative; margin-top: auto; padding-bottom: 40px; pointer-events: none; }
-.hero__title { font-family: var(--font-display); font-size: var(--fs-display); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; }
-.hero__sub { margin-top: 16px; max-width: 30em; color: var(--text-sub); }
+/* 제목은 화면 폭을 거의 채운다(세로 화면 13vw). 부제와 3배 넘게 차이 난다 (design.md 32절) */
+.hero__title { font-family: var(--font-display); font-size: min(13vw, 6rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; }
+.hero__sub { margin-top: 20px; max-width: 30em; color: var(--text-sub); text-wrap: balance; }
 /* 첫 화면 버튼 2개. 글자 칸은 누름을 통과시키므로 버튼만 되살린다 */
-.hero__btns { display: flex; gap: 8px; margin-top: 24px; }
+.hero__btns { display: flex; gap: 8px; margin-top: 28px; }
 .hero__btns .btn { pointer-events: auto; }
 @media (max-width: 768px) { .hero__btns .btn { padding: 0 18px; } }
-/* 세로 휴대폰: 헤더와 글자 칸(버튼 포함 약 290px) 사이에 스피커가 다 들어오게 */
-@media (max-width: 768px) and (max-aspect-ratio: 1/1) { .hero__video, .hero__img { --mw: min(240vw, (100svh - 346px) * 2.2); top: calc(50svh - 117px); } }
+/* 세로 휴대폰: 헤더와 글자 칸(제목 두 줄 28.6vw + 나머지) 사이에 스피커가 다 들어오게 */
+@media (max-width: 768px) and (max-aspect-ratio: 1/1) { .hero__video, .hero__img { --mw: min(240vw, (100svh - 262px - 28.6vw) * 2.2); top: calc(50svh - 75px - 14.3vw); } }
 @media (min-width: 769px) {
   .hero { min-height: 640px; }
   .hero__text { padding-bottom: 72px; }
-  .hero__sub { margin-top: 24px; }
+  .hero__sub { margin-top: 32px; }
+  .hero__btns { margin-top: 40px; }
+}
+/* 가로 화면: 글자 칸을 스피커와 같은 높이 가운데에 둔다 */
+@media (min-aspect-ratio: 1/1) {
+  .hero__text { margin-block: auto; padding: var(--header-h) var(--pad-x) 0; }
+  .hero__title { font-size: min(7.8vw, 17svh, 7rem); }
 }
 
 /* 가로로 눕힌 휴대폰: 버튼까지 한 화면에 */
-@media (max-height: 500px) and (orientation: landscape) { .hero { min-height: 0; } .hero__text { padding-bottom: 24px; } .hero__sub { margin-top: 12px; } .hero__btns { margin-top: 16px; } }
+@media (max-height: 500px) and (orientation: landscape) { .hero { min-height: 0; } .hero__sub { margin-top: 12px; } .hero__btns { margin-top: 16px; } }
 
 /* ---------- 실적 ---------- */
 .stats { display: grid; grid-template-columns: 1fr; }
@@ -421,13 +430,13 @@ main:focus { outline: none; } /* 건너뛰기로 옮겨 온 초점 자리. 조�
 }
 
 /* ---------- 푸터 ---------- */
-.footer { border-top: 1px solid var(--line); padding: 40px 0 48px; color: var(--text-sub); }
+.footer { border-top: 1px solid var(--line); padding: 64px 0 56px; color: var(--text-sub); }
 .footer .logo { margin-bottom: 32px; }
 .footer__nav { display: grid; grid-template-columns: auto 1fr; gap: 0 48px; margin-bottom: 40px; font-size: var(--fs-small); }
 .footer__nav a, .footer__nav button { display: block; padding: 10px 0; line-height: 24px; transition: color 200ms var(--ease); }
 @media (hover: hover) and (pointer: fine) { .footer__nav a:hover, .footer__nav button:hover { color: var(--text); } }
 @media (min-width: 769px) {
-  .footer { padding: 64px 0 48px; }
+  .footer { padding: 96px 0 64px; }
   .footer .wrap { display: grid; grid-template-columns: 1fr auto; align-items: start; }
   .footer__nav { gap: 0 80px; margin-bottom: 56px; }
   .footer__nav a, .footer__nav button { padding: 6px 0; }
@@ -619,8 +628,8 @@ main:focus { outline: none; } /* 건너뛰기로 옮겨 온 초점 자리. 조�
 [data-product="studio"] .p-hero__stage img, [data-product="buds"] .p-hero__stage img { transform: scale(1.2); }
 .p-hero__text { padding: 8px var(--pad-x) 40px; }
 .p-hero__name { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: 500; font-style: italic; line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 16px; }
-.p-hero__title { font-family: var(--font-display); font-size: clamp(2.25rem, 1.2rem + 4.4vw, 5rem); font-weight: 500; line-height: 1.12; letter-spacing: -0.025em; }
-.p-hero__sub { margin-top: 16px; color: var(--text-sub); max-width: 28em; }
+.p-hero__title { font-family: var(--font-display); font-size: min(11vw, 5rem); font-weight: 500; line-height: 1.12; letter-spacing: -0.025em; }
+.p-hero__sub { margin-top: 20px; text-wrap: balance; color: var(--text-sub); max-width: 28em; }
 @media (min-width: 769px) {
   .p-hero { display: grid; grid-template-columns: 1fr 1.15fr; align-items: end; min-height: 100svh; max-width: calc(var(--max) + var(--pad-x) * 2); margin: 0 auto; padding: var(--header-h) var(--pad-x) 0; }
   .p-hero__text { order: 1; padding: 0 0 80px; }
